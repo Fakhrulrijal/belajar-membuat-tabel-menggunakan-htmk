@@ -1,2 +1,2 @@
-# belajar-membuat-tabel-menggunakan-htmk
+# belajar-membuat-tabel-menggunakan-html
 membuat tabel
